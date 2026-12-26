@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Jason
 
-<!--
-**jasonwb/jasonwb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning smart contract security by breaking things, then writing down why they broke.
 
-Here are some ideas to get you started:
+I came to Solidity from web bug bounty hunting. I'm self-taught, based in Ontario, Canada, and working toward my first smart contract security role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Working on now
+
+- **Damn Vulnerable DeFi**: starting from the first challenge
+- **CodeHawks First Flights**: currently on TSwap, an AMM
+- **Ethernaut**: solving levels with my own attacker contracts in Foundry
+
+## Write-ups
+
+First one coming soon. Each will cover the bug, why it works, the impact, the fix, and what fooled me along the way.
+
+## Background
+
+- **Web security research:** HTTP request smuggling, SSRF, cache poisoning
+- **Tools I've built:** a differential HTTP fuzzer (Caido plugin), Burp extensions, recon scripts
+- **Smart contract tools I use:** Foundry, Slither, Remix
+
+## Get in touch
+
+Open to junior smart contract security roles, remote from Canada.
